@@ -6,7 +6,6 @@ We offer a web application that will assist students to create study groups to l
 StydY is inspired by the software engineering project proposal of Rohan Swaby:
 > StudY is a service that provide students with a platform to create study groups that meets on a specific college campus. This platform will only focus on colleges in New York City. It’s similar to meetup app but for college students who wants to start a study group for a specific subject.    
 -- _Rohan Swaby, CCNY student_
-
 ***
 ## Meet the Team
 ### Iteration I
@@ -14,11 +13,13 @@ StydY is inspired by the software engineering project proposal of Rohan Swaby:
 * Victor Hong - Unit Tester,  Presenter
 * Hanna Nekhniadovich - Documenter
 * Rohan Swaby - Customer
-
 ### backend
 * Moustafa Abdou - Continuous Integration/Delivery
 * Carlos Ng Sang - Code Reviewer
 * Francisco Springer - Designer
+## GitHub repository
+Please follow this link on GitHub to get more details on the project: 
+[StudY](https://github.com/CSC59939/studY)
 
 
 
