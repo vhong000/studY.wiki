@@ -17,7 +17,7 @@ StydY is inspired by the software engineering project proposal of Rohan Swaby:
 * Moustafa Abdou - Continuous Integration/Delivery
 * Carlos Ng Sang - Code Reviewer
 * Francisco Springer - Designer
-## GitHub repository
+## GitHub Repository
 Please follow this link on GitHub to get more details on the project: 
 [StudY](https://github.com/CSC59939/studY)
 
