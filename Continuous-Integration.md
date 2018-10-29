@@ -1,7 +1,7 @@
-We use a self-hosted CI/CD server that runs Jenkins, where we've setup a multibranch pipeline with the following hooks:
+We use a self-hosted CI/CD solution (Jenkins) with a multibranch pipeline that has the following hooks:
 - push events to feature branches 
 - PRs: test + build against master
-- post-merge checks + deployment
+- post-merge checks + deployment/release
 
 ##### pipeline stats: [http://52.207.169.97:8080/blue/organizations/jenkins/studY/activity](http://52.207.169.97:8080/blue/organizations/jenkins/studY/activity)
 
