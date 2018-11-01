@@ -18,8 +18,8 @@ Download requirements and start project
 To deactivate( from anywhere ) the virtualenv:
        + deactivate 
 ## Frontend
-* go to the github repo and download the project
+* go to the github repo and clone the project
 * cd to the folder where you saved the project
 * cd frontend/
-* run `npm init` 
+* run `npm install` 
 * run `npm start`
