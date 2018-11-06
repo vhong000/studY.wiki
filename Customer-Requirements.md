@@ -6,7 +6,11 @@ As a StudY User, I need to be able to register using my student email address,lo
 ## Acceptance Criteria
 * Register using school email
 * Login to the platform
-* View a map with all possible locations for story group meet ups
+* Create event
+* Join event
+* Leave event
+* View event
+
 
 
 
