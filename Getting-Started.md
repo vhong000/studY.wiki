@@ -1,6 +1,6 @@
 This page will focus on giving directions on how to run the project locally on your computers
 ## Backend
-How to run the backend end for the first time:
+How to run the backend for the first time:
 
 Prereq: pip3 and virtualenv 
 * 1) git clone [repo url]
