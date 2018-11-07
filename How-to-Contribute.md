@@ -6,7 +6,7 @@ It would be great if you are familiar with the following technology as that is w
 * python
 * django
 
-No worries if you are not familiar with the above technology. We welcome anyone who is eager to learn. Basic HTML, CSS, JS will be sufficient to start with. We will help you by providing best online resources, Q&A sessions, necessary guidelines.
+No worries if the above list is new to you. We welcome anyone who is eager to learn. Basic HTML, CSS, JS will be sufficient to start with. Choose the technology you would like to learn and dive into it. We will help you by providing best online resources, Q&A sessions, necessary guidelines.
 ## Communication
 Proper communication is important! We use Slack as a platform for communication. You can find us there 24/7. You can ask questions, share your suggestions, get breaking news updates on project, complain that tests are failing, well.. literally every project related issue can be raised there. 
 
@@ -37,7 +37,7 @@ We use GitHub as a development platform for our project. Steps to proceed while 
 ## Done
 - Merge once you feel confident in the code and its impact on the project.
 
-## Running the project locally on your computers
+## Running the project locally on your computer
 ## Backend
 How to run the backend for the first time:
 
@@ -63,7 +63,7 @@ To deactivate( from anywhere ) the virtualenv:
 * run `npm install` 
 * run `npm start`
 
-And most important:
+## And most important:
 * be proactive: ask questions, share your ideas, be devoted
 * be honest: with your availability, expectations, failures and achievements
 * stay positive: we are all here to learn, so let's help each other enjoy this process
