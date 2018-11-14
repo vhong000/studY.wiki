@@ -3,17 +3,26 @@ This page will focus on giving directions on how to run the project locally on y
 How to run the backend for the first time:
 
 Prereq: pip3 and virtualenv 
-* 1) git clone [repo url]
-* 2) cd studY/
- 
-Create a .venv folder using virtualenv
-*  3)  virtualenv .venv
-* 4)  source .venv/bin/activate 
+* #git clone [repo url]
+* #cd studY/
+* #install python and pip3
+* #python -V
+* #pip3 -V
+
+ Create a .venv folder using virtualenv
+* #virtualenv .venv
+* #source .venv/bin/activate 
 
 Download requirements and start project
-*  5)  cd backend/
-*  6)  pip3 install -r requirements.txt
-* 7)  python manage.py runserver 
+* #pip3 install --user -r requirements.txt
+* #pip3 install --user  virtualenv
+* #python ./manage.py migrate                                 ---
+* #ls
+* #python ./manage.py makemigrations
+* #python ./manage.py migrate
+* #python ./manage.py populatedb --dirpath events/data/
+* #python ./manage.py topicsdb --dirpath events/data/topics/topics.json
+* #python ./manage.py runserver 
 
 To deactivate( from anywhere ) the virtualenv:
        + deactivate 
