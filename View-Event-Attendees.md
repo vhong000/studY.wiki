@@ -1,1 +1,1 @@
-Details will be provided
+### View Event Attendees
