@@ -2,6 +2,7 @@
 * [About](https://github.com/CSC59939/studY/wiki/About)
 * [Customer Requirements](https://github.com/CSC59939/studY/wiki/Customer-Requirements)
 * [Technology Stack](https://github.com/CSC59939/studY/wiki/Technology-Stack)
+* [Release 1.0](https://github.com/CSC59939/studY/wiki/Release-1.0)
 ***
 **Make It Happen**
 * [Getting Started](https://github.com/CSC59939/studY/wiki/Getting-Started)
