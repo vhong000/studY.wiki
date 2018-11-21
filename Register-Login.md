@@ -1,4 +1,3 @@
-:trollface:
 ### Register
 When the users clicks register button on the home screen, they get redirected to the register modal. The user needs to fill out the following fields to register: first name, last name, email, password, school, major. These fields are required. Autocomplete feature is implemented to help the user register. The selection of schools is provided in the drop-down list with school options. Only students with valid cuny emails are able to register. If the user inputs not a cuny email, a warning message is displayed "Must be a valid CUNY Email". If email is not provided, a warning message is displayed "Email is required". The user account is created after a successful registration, and they are automatically logged into their account page.
 ### Login
