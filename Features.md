@@ -7,8 +7,9 @@ The user is able to create event after clicking Create Event button on the Event
 ### Delete event
 If the user is the creator of the event, they have an option to delete the event they saved. On the event details page the user will find a delete event button. By pressing this button, the event will be deleted. Other users will not e able to see as well.
 ### Joining event
-If the user is not the creator of the event, but they would like to take part in this event, they can join the event they like. On the event details page the user will find a join event button. By pressing this button, the user will join the event. Also, the number of users visiting this event will be incremented. Now the user have the option to leave the event as leave event button is also displayed on the event details page. 
+If the user is not the creator of the event, but they would like to take part in this event, they can join the event they like. On the event details page the user will find a join event button. By pressing this button, the user will join the event. Also, the number of users visiting this event will be incremented and displayed on the event details screen. Under the field Attending the user will be able to see his and other users names attending the event. Now the user have the option to leave the event as leave event button is also displayed on the event details page. 
 ### Leaving event
+After a user joined the event, they have an option to leave the event. The leave event button is getting displayed on the event details page. By pressing this button, the user is leaving the event. His name is no longer displayed under Attending field and the count of users attending the event is decremented. 
 ### View event attendees
 ### List event by topic, sorted by date
 ### User Profile
