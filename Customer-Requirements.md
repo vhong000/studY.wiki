@@ -10,6 +10,8 @@ As a StudY User, I need to be able to register using my student email address,lo
 * Join event
 * Leave event
 * View event
+* User profile
+* Map event
 
 
 
