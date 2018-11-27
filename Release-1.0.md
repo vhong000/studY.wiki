@@ -1,3 +1,16 @@
+
+This document will outline the minimum requirement for user story for out first release on **November 7th**
+
+| User Stories                                                 
+|:---                                                                |
+|As a **StudY User**,  I need to be able to register using my student email address, login using my student email and view all the possible categories(subjects)-(2 weeks)|
+|As a User, On the landing page, I click on Math and it will show me a list of sub-categories/sub-topics|
+|As a User, I can choose a subtopic and see all the events for that subtopic |
+|As a User, I can join an event, leave an event, create an event and Delete an event|  
+
+
+
+
 ### Completed features
 * Register
 * Login
