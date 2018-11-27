@@ -15,5 +15,5 @@ This document will outline the requirement for user story for the final release 
 ### Future features
 * View attendee's upcoming events
 * Comment on a event
-* Edit user Profile
+* Edit user profile
 
