@@ -16,7 +16,6 @@ Prereq: pip3 and virtualenv
 Download requirements and start project
 * #pip3 install --user -r requirements.txt
 * #pip3 install --user  virtualenv
-* #python ./manage.py migrate                                 ---
 * #ls
 * #python ./manage.py makemigrations
 * #python ./manage.py migrate
