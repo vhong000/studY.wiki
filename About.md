@@ -12,11 +12,10 @@ StydY is inspired by the software engineering project proposal of Rohan Swaby:
 ### frontend
 * Victor Hong - Unit Tester,  Presenter
 * Hanna Nekhniadovich - Documenter
-* Rohan Swaby - Customer
+* Rohan Swaby - Code reviewer & tracker
 ### backend
 * Moustafa Abdou - Continuous Integration/Delivery
-* Carlos Ng Sang - Code Reviewer
-* Francisco Springer - Designer
+* Carlos Ng Sang - Customer & Designer
 ## GitHub Repository
 Please follow this link on GitHub to get more details on the project: 
 [StudY](https://github.com/CSC59939/studY)
