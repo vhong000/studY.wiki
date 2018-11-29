@@ -10,4 +10,4 @@ We use a self-hosted CI/CD solution (Jenkins) with a multibranch pipeline that h
 - Nginx
 - uWSGI
 
-##### host: [http://52.207.169.97:8000](http://52.207.169.97:8000)
+##### host: [https://studyy-app.herokuapp.com/](https://studyy-app.herokuapp.com/)
