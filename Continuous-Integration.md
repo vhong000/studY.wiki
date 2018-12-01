@@ -1,13 +1,14 @@
-We use a self-hosted CI/CD solution (Jenkins) with a multibranch pipeline that has the following hooks:
-- push events to feature branches 
-- PRs: test + build against master
-- post-merge checks + deployment/release
+### Continuous Integration
+- We use Travis CI to run tests and for automated deployment
+- PRs and push events to feature branches trigger 2 sequential builds
+   - Django/API tests (Python 3.6 runtime)
+   - UI tests (Node.js runtime)
+- After passing all checks and approval from at least 1 reviewer, PRs are merged into master followed by deployment to heroku
 
-##### pipeline stats: [http://52.207.169.97:8080/blue/organizations/jenkins/studY/activity](http://52.207.169.97:8080/blue/organizations/jenkins/studY/activity)
 
-----
-##### deployment setup
-- Nginx
-- uWSGI
+### Deployment setup (Heroku)
+- gunicorn WSGI server
+- WhiteNoise to serve static assets
+- heroku-postgres db backend
 
 ##### host: [https://studyy-app.herokuapp.com/](https://studyy-app.herokuapp.com/)
