@@ -8,15 +8,14 @@ StydY is inspired by the software engineering project proposal of Rohan Swaby:
 -- _Rohan Swaby, CCNY student_
 ***
 ## Meet the Team
-### Iteration I
-### frontend
-* Victor Hong - Unit Tester,  Presenter
-* Hanna Nekhniadovich - Documenter
-* Rohan Swaby - Customer
-### backend
-* Moustafa Abdou - Continuous Integration/Delivery
-* Carlos Ng Sang - Code Reviewer
-* Francisco Springer - Designer
+| Name                  | Release 1                         |  Release 2            |
+| -------------         |:---------------------------------:|:---------------------:|
+| Victor Hong           | Unit Tester & Presenter           | Presenter & Unit Tester|
+| Hanna Nekhniadovich   | Documenter                        | Documenter            |
+| Rohan Swaby           | Customer                          | Code reviewer & Tracker|
+| Moustafa Abdou        | Continuous Integration/Delivery   | CI/CD                 |
+| Carlos Ng Sang        | Code Reviewer                     | Customer & Designer   |
+
 ## GitHub Repository
 Please follow this link on GitHub to get more details on the project: 
 [StudY](https://github.com/CSC59939/studY)
