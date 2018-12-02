@@ -6,7 +6,7 @@ It would be great if you are familiar with the following technology as that is w
 * python
 * django
 
-No worries if the above list is new to you. We welcome anyone who is eager to learn. Basic HTML, CSS, JS will be sufficient to start with. Choose the technology you would like to learn and dive into it. We will help you by providing best online resources, Q&A sessions, necessary guidelines.
+No worries if the above list is new to you. We welcome anyone who is eager to learn. Basic HTML, CSS, JS will be sufficient to start with. We utilize Es-lint linting to ensure industry standard JavaScript no matter the experience level. Choose the technology you would like to learn and dive into it. We will help you by providing best online resources, Q&A sessions, necessary guidelines.
 ## Communication
 Proper communication is important! We use Slack as a platform for communication. You can find us there 24/7. You can ask questions, share your suggestions, get breaking news updates on project, complain that tests are failing, well.. literally every project related issue can be raised there. 
 
