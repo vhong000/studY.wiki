@@ -17,7 +17,7 @@
 * [View Event Attendees](https://github.com/CSC59939/studY/wiki/View-Event-Attendees)
 * [User/Attendee Profile](https://github.com/CSC59939/studY/wiki/User-Profile)
 * [Map](https://github.com/CSC59939/studY/wiki/Map)
-* [Comments](https://github.com/CSC59939/studY/wiki/Comments)
+* [Commenting](https://github.com/CSC59939/studY/wiki/Comments)
 ***
 **CI/CD**
 * [Continuous Integration](https://github.com/CSC59939/studY/wiki/Continuous-Integration)
