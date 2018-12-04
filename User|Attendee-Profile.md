@@ -1,0 +1,4 @@
+### User Profile
+When the user clicks on their name on the home screen, they are redirected to their profile page. On the profile page the user is able to see their contact information (email), general information (first name, last name, school, major), additional information. Under additional information the user is able to see a list of events they organized and a list of events they joined. 
+### Attendee Profile
+When the user clicks on the attendee name in the event details page, they are redirected to the attendee profile page. On the attendee profile page the user is able to see the attendee's contact information (email), general information (first name, last name, school, major), additional information. Under additional information the user is able to see a list of events an attendee organized and a list of events an attendee joined. 
