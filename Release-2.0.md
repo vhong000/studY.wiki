@@ -6,7 +6,7 @@ This document will outline the requirement for user story for the final release 
 |:---                                                                |
 |As a user I can see and edit my profile.|
 |As a user I can view each attendee's upcoming events.|
-|As a user I can comment the event.|
+|As a user I can make comment on the event.|
 
 
 ### Completed features
