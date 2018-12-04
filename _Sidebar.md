@@ -15,7 +15,9 @@
 * [Create/Delete Event](https://github.com/CSC59939/studY/wiki/Create%7CDelete-Event)
 * [Join/Leave Event](https://github.com/CSC59939/studY/wiki/Join%7CLeave-Event)
 * [View Event Attendees](https://github.com/CSC59939/studY/wiki/View-Event-Attendees)
-* [User Profile](https://github.com/CSC59939/studY/wiki/User-Profile)
+* [User/Attendee Profile](https://github.com/CSC59939/studY/wiki/User-Profile)
+* [Map](https://github.com/CSC59939/studY/wiki/Map)
+* [Comments](https://github.com/CSC59939/studY/wiki/Comments)
 ***
 **CI/CD**
 * [Continuous Integration](https://github.com/CSC59939/studY/wiki/Continuous-Integration)
