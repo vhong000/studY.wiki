@@ -12,8 +12,9 @@ This document will outline the requirement for user story for the final release 
 ### Completed features
 * Map of events location
 * Additional polishes to application presentation
-### Future features
 * View attendee's upcoming events
 * Comment on a event
 * Edit user profile
+### Future features
+
 
