@@ -14,7 +14,7 @@
 * [Register/Login](https://github.com/CSC59939/studY/wiki/Register%7CLogin)
 * [Create/Delete Event](https://github.com/CSC59939/studY/wiki/Create%7CDelete-Event)
 * [Join/Leave Event](https://github.com/CSC59939/studY/wiki/Join%7CLeave-Event)
-* [View Event Attendees](https://github.com/CSC59939/studY/wiki/View-Event-Attendees)
+* [View Event Attendees](https://github.com/CSC59939/studY/wiki/User%7CAttendee-Profile)
 * [User/Attendee Profile](https://github.com/CSC59939/studY/wiki/User-Profile)
 * [Map](https://github.com/CSC59939/studY/wiki/Map)
 * [Commenting](https://github.com/CSC59939/studY/wiki/Commenting)
