@@ -26,3 +26,6 @@ This document will outline the minimum requirement for user story for out first 
 * Additional polishes to application presentation
 * User Profile
 
+Slides for Release 1.0: https://docs.google.com/presentation/d/1xUrZzFEt3ZsOw5AbjtFluIl2hs7g5CxQbXRkOfEwGCI/edit
+
+
