@@ -19,3 +19,4 @@ This document will outline the requirement for user story for the final release 
 * Edit user profile
 
 
+Slides for Release 2.0 https://docs.google.com/presentation/d/1f2Jg9ZssCQeb1wKhuu35U7a5cBp1Fs1BQmoglDBPfX4/edit#slide=id.g46059a49de_0_195
