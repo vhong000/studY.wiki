@@ -9,13 +9,18 @@ This document will outline the requirement for user story for the final release 
 |As a user I can make comment on the event.|
 
 
-### Completed features
+### Planned to complete features
 * Map of events location
 * Additional polishes to application presentation
 * View attendee's upcoming events
 * Comment on a event
+* Edit user profile
 
-### Future features
+### Completed features
+* Map of events location is displayed
+* Additional polishes in frontend were completed
+* User is able to see their upcoming events as well as upcoming events of the attendees
+* Comment on a event
 * Edit user profile
 
 
