@@ -20,3 +20,7 @@ StydY is inspired by the software engineering project proposal of Rohan Swaby:
 Please follow this link on GitHub to get more details on the project: 
 [StudY](https://github.com/CSC59939/studY)
 
+### Site
+[https://studyy-app.herokuapp.com/](https://studyy-app.herokuapp.com/)
+
+
