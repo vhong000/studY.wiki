@@ -16,7 +16,7 @@
 * [Join/Leave Event](https://github.com/CSC59939/studY/wiki/Join%7CLeave-Event)
 * [View Event Attendees](https://github.com/CSC59939/studY/wiki/User%7CAttendee-Profile)
 * [User/Attendee Profile](https://github.com/CSC59939/studY/wiki/User%7CAttendee-Profile)
-* [Map](https://github.com/CSC59939/studY/wiki/Map)
+* [Event Map](https://github.com/CSC59939/studY/wiki/Event-Map)
 * [Commenting](https://github.com/CSC59939/studY/wiki/Commenting)
 ***
 **CI/CD**
