@@ -8,7 +8,7 @@
 **Make It Happen**
 * [Getting Started](https://github.com/CSC59939/studY/wiki/Getting-Started)
 * [How to Contribute](https://github.com/CSC59939/studY/wiki/How-to-Contribute)
-* [Code Review](https://github.com/CSC59939/studY/wiki/Code-Review)
+* [Code Review Guide](https://github.com/CSC59939/studY/wiki/Code-Review-Guide)
 * [Documentation Guide](https://github.com/CSC59939/studY/wiki/Documentation-Guide)
 ***
 **Features**
