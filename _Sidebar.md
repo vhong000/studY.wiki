@@ -10,6 +10,7 @@
 * [How to Contribute](https://github.com/CSC59939/studY/wiki/How-to-Contribute)
 * [Code Review Guide](https://github.com/CSC59939/studY/wiki/Code-Review-Guide)
 * [Documentation Guide](https://github.com/CSC59939/studY/wiki/Documentation-Guide)
+* [Unit Testing Guide](https://github.com/CSC59939/studY/wiki/Unit-Testing-guide)
 ***
 **Features**
 * [Register/Login](https://github.com/CSC59939/studY/wiki/Register%7CLogin)
