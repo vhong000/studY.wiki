@@ -9,6 +9,7 @@
 * [Getting Started](https://github.com/CSC59939/studY/wiki/Getting-Started)
 * [How to Contribute](https://github.com/CSC59939/studY/wiki/How-to-Contribute)
 * [Code Review](https://github.com/CSC59939/studY/wiki/Code-Review)
+* [Documentation Guide](https://github.com/CSC59939/studY/wiki/Documentation-Guide)
 ***
 **Features**
 * [Register/Login](https://github.com/CSC59939/studY/wiki/Register%7CLogin)
