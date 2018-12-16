@@ -20,6 +20,7 @@
 * [User/Attendee Profile](https://github.com/CSC59939/studY/wiki/User%7CAttendee-Profile)
 * [Event Map](https://github.com/CSC59939/studY/wiki/Event-Map)
 * [Commenting](https://github.com/CSC59939/studY/wiki/Commenting)
+* [Edit Profile](https://github.com/CSC59939/studY/wiki/Edit-Profile)
 ***
 **CI/CD**
 * [Continuous Integration](https://github.com/CSC59939/studY/wiki/Continuous-Integration)
